@@ -1,8 +1,10 @@
 Folgende Packages werden mit den erstellten Oomph-Setup-Dateien installiert:
--	Eclipse Mars (Modeling Edition)
--	MyLyn
--	MyLyn GitHub Connector
+* Eclipse Mars (Modeling Edition)
+* MyLyn
+* MyLyn GitHub Connector
+
 Außerdem wird ein GitClone-Task ausgeführt, der das Repository automatisch auscheckt. Für das Setup bitte folgende Schritte ausführen:
+
 * Download des entsprechenden Eclipse Installers unter https://eclipse.org/downloads/ und ausführen der Executable-Datei.
 * Wechsel in den Advanced Mode (Nach Belieben auswählen, ob der Installer am selben Ort bleiben soll, oder nicht.)
 * Auswahl des Knotenpunktes <User Products> und hinzufügen der Produkt-Setup Datei SYMO4PD_IDE.setup. Weiter mit Next.
