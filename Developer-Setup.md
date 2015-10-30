@@ -7,7 +7,7 @@ Außerdem wird ein GitClone-Task ausgeführt, der das Repository automatisch aus
 
 * Download des entsprechenden Eclipse Installers unter https://eclipse.org/downloads/ und ausführen der Executable-Datei.
 
-* Wechsel in den _Advanced Mode_ (Nach Belieben auswählen, ob der Installer am selben Ort bleiben soll, oder nicht.)
+* Wechsel in den _Advanced Mode_ (Nach Belieben auswählen, ob der Installer am selben Ort bleiben soll, oder nicht.) ![Switching to Advanced Mode](https://github.com/AxelBerres/SYMO4PD/blob/master/setup/screenshots/ScrSh1.png)
 
 * Auswahl des Knotenpunktes _<User Products>_ und hinzufügen der Produkt-Setup Datei _SYMO4PD_IDE.setup_. Weiter mit _Next_.
 
