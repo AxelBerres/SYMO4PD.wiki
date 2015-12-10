@@ -5,7 +5,7 @@ Folgende Packages werden mit den erstellten Oomph-Setup-Dateien installiert:
 
 Außerdem wird ein GitClone-Task ausgeführt, der das Repository automatisch auscheckt. Für das Setup bitte folgende Schritte ausführen:
 
-* Download des entsprechenden Eclipse Installers unter https://eclipse.org/downloads/ und ausführen der Executable-Datei.
+* Download des entsprechenden 64bit Eclipse Installers unter https://eclipse.org/downloads/ und ausführen der Executable-Datei.
 
 * Wechsel in den _Advanced Mode_ (Nach Belieben auswählen, ob der Installer am selben Ort bleiben soll, oder nicht.) ![Switching to Advanced Mode](https://github.com/AxelBerres/SYMO4PD/blob/master/setup/screenshots/ScrSh1.png)
 
