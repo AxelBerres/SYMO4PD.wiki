@@ -7,6 +7,7 @@ Whereas design models are used to prescribe a new or evolved product before it b
 |------------------|------------|
 |Descriptive|Prescriptive|
 |Open World Assumption|Closed World Assumption|
+|Default groud air temperature is 20 ° C|The lowest considered groud temerature for product A is -40 °C|
 
 Designers use the Reference Ontology to express that objects and relations represent the same thing or different thing. As ontology languages usually express semantics by logical relations between entities, a concept referenced by a model object has a context. This context can be used by the SYMO4PD system to recommend reference concepts for adjacent model objects or to recommend a suitable container for an imported object from another model.
 
