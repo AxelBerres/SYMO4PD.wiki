@@ -1,3 +1,3 @@
 Welcome to the SYMO4PD wiki!
-## Articles on important COmponents
+### Articles on important components
 [[Reference Ontology]]
