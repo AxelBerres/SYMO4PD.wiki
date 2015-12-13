@@ -11,6 +11,6 @@ Whereas design models are used to prescribe a new or evolved product before it b
 
 Designers use the Reference Ontology to express that objects and relations represent the same thing or different thing. As ontology languages usually express semantics by logical relations between entities, a concept referenced by a model object has a context. This context can be used by the SYMO4PD system to recommend reference concepts for adjacent model objects or to recommend a suitable container for an imported object from another model.
 
-##Examples
+##Application examples
 * If a container object "e" from a design model references the ontology concept SystemComponent:Engine than the container object "w" which is connected to "e" is most probably the ontology concept SystemComponent:Wing.
 * Designer A imports object "cd1" referncing SystemComponent:CompressorDisk the Model of Designer B. The SYMO4PD system looks for suitable container objects in the model of Designer A. Designer B used the conteiner object "ca1" referencing SystemComponent:CompressorAssempbly which is not references in the Model of Designer A. However, the model of Designer A contains a container object "ea" referencing SystemComponent:TurboEngineAssembly, which according to the Reference Ontology is a suitable container for SystemComponent:CompressorDisk which has an indirect part-of relation to it.
