@@ -1,6 +1,6 @@
 The SYMO4PD project aims at developing an innovative system of collaborative system design editors which which employ a common ontology Thei Reference Ontology provides semantic references for objects and relations in these design models. Thereby, the SYMOP4PD system facilitates the exchange of model objects and relations according to their meaning.
 If a group of system designers uses the Reference Ontology it must contain at least all concepts which are relevant for more than one designer of that group. Accordingly, the scope of the system models and the Reference Ontology are similar.
-##Differences between the Reference Ontology and Design Models
+##Differences between the Reference Ontology and design models
 Whereas design models are used to prescribe a new or evolved product before it becomes reality by implementaion or manufacturing, the Reference Ontology describes system components and their relations and characteristics but do not contain the topology and states of the designed product.
 
 |Reference Ontology|Design Model|
